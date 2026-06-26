@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist-python/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive configuration
+server/overrides.json
+server/.env
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Uploads (if any)
+.uploads/

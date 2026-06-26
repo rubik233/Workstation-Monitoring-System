@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>工作站状态监测</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div class="brand-text">
+        <h1>工作站状态监测系统</h1>
+        <span class="subtitle">WORKSTATION STATUS MONITOR</span>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="summary" id="summary">
+        <div class="sum-item"><span class="sum-num" id="sum-busy">0</span><span class="sum-label">忙碌</span></div>
+        <div class="sum-item"><span class="sum-num" id="sum-idle">0</span><span class="sum-label">空闲</span></div>
+        <div class="sum-item"><span class="sum-num" id="sum-offline">0</span><span class="sum-label">离线</span></div>
+      </div>
+      <div class="conn">
+        <span class="conn-dot" id="conn-dot"></span>
+        <span id="conn-text">连接中…</span>
+      </div>
+      <div class="clock" id="clock">--:--:--</div>
+    </div>
+  </header>
+
+  <main class="grid" id="grid"></main>
+
+  <footer class="footer">
+    <span id="last-update">等待数据…</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
